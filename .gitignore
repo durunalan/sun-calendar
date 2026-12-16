@@ -1,0 +1,4 @@
+# data/ is downloaded again by scripts/01_fetch.py (about 76 MB)
+data/
+__pycache__/
+.DS_Store

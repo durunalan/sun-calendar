@@ -1,0 +1,42 @@
+Istanbul {'apr': 5.875, 'sep': 5.9889, 'may': 7.5663, 'aug': 8.1453, 'ozone_apr': 364.3, 'ozone_sep': 299.5, 'elev_apr': 58.96, 'elev_sep': 51.73, 'cmf_apr': 0.846, 'cmf_sep': 0.913, 'dose_sep_apr': 1.039, 'uv_sep8': 6.5945} season {'days': 241, 'first': 57, 'last': 297, 'outside_summer_days': 149, 'outside_summer_share': 0.6183} twin of 8 Sep 2023-04-28 6.5858
+examples {'athens': {'spring': 109, 'autumn': 256, 'uv_spring': 6.8292, 'uv_autumn': 6.8536, 'ratio': 0.2965}, 'oslo': {'spring': 120, 'autumn': 238}, 'finland': {'aug1_5_vs_july': 0.4826, 'uv_aug1_5_vs_july': 0.8927, 'jul29_31_vs_july': 0.6523}, 'turkish_article': {'first': '20240801', 'views': 1571, 'per_day': 1.844}, 'total_views': 983406, 'istanbul_mirror': {'lat': 40.97, 'day': 117, 'elevation': 63.26, 'mirror': 225, 'uv_twin': 117}, 'peaks': {'el': {'curiosity': 156, 'uv': 191}, 'it': {'curiosity': 168, 'uv': 186}, 'he': {'curiosity': 176, 'uv': 192}, 'fr': {'curiosity': 199, 'uv': 177}, 'cs': {'curiosity': 166, 'uv': 181}, 'de': {'curiosity': 171, 'uv': 178}, 'nl': {'curiosity': 176, 'uv': 177}, 'da': {'curiosity': 156, 'uv': 176}, 'ru': {'curiosity': 165, 'uv': 176}, 'sv': {'curiosity': 202, 'uv': 177}, 'fi': {'curiosity': 141, 'uv': 178}, 'no': {'curiosity': 198, 'uv': 179}, 'ko': {'curiosity': 139, 'uv': 200}, 'ja': {'curiosity': 208, 'uv': 196}}}
+athens twin 2023-04-20 2023-09-14 oslo twin 2023-05-01 2023-08-27
+Turkey {'sep_ge_apr': 12, 'sep_minus_apr_min': -0.03, 'sep_minus_apr_max': 0.31, 'dose_sep_apr_min': 0.996, 'dose_sep_apr_max': 1.109, 'season_days_min': 239, 'season_days_max': 279, 'outside_min': 0.6151, 'outside_max': 0.6703}
+  İstanbul  Apr 5.88 Sep 5.99 dose 1.039 days 241 27 Feb..25 Oct outside 0.6183
+  Ankara    Apr 6.53 Sep 6.71 dose 1.088 days 254 19 Feb..30 Oct outside 0.6378
+  İzmir     Apr 6.47 Sep 6.65 dose 1.069 days 257 19 Feb..02 Nov outside 0.642
+  Antalya   Apr 6.85 Sep 7.13 dose 1.068 days 270 13 Feb..09 Nov outside 0.6593
+  Adana     Apr 6.91 Sep 7.22 dose 1.082 days 269 14 Feb..09 Nov outside 0.658
+  Muğla     Apr 6.89 Sep 7.15 dose 1.082 days 269 14 Feb..09 Nov outside 0.658
+  Kayseri   Apr 6.88 Sep 7.10 dose 1.109 days 270 07 Feb..03 Nov outside 0.6593
+  Mardin    Apr 7.25 Sep 7.54 dose 1.108 days 271 12 Feb..09 Nov outside 0.6605
+  Van       Apr 7.65 Sep 7.72 dose 1.09 days 279 03 Feb..08 Nov outside 0.6703
+  Erzurum   Apr 7.19 Sep 7.15 dose 1.089 days 269 06 Feb..01 Nov outside 0.658
+  Samsun    Apr 5.89 Sep 5.97 dose 1.041 days 239 28 Feb..24 Oct outside 0.6151
+  Rize      Apr 6.07 Sep 6.14 dose 0.996 days 241 27 Feb..25 Oct outside 0.6183
+summary {'n': 12, 'cur_below_uv': 12, 'country_years': 105, 'country_years_below': 102, 'twin_min': 0.365, 'twin_max': 0.897, 'twin_below_one': 11, 'uv_drop_max': 0.115, 'uv_drop_min': -0.007, 'temp_sep_minus_apr_min': 5.25, 'temp_sep_minus_apr_max': 7.97, 'total_up': 8, 'total_flat': 4, 'total_down': 0, 'total_sep_apr_min': 0.85, 'total_sep_apr_max': 0.968, 'share_below_uv': 12, 'cur_below_dose': 12, 'sep_apr_cur_median': 0.542, 'twin_share_median': 0.744, 'twin_share_below_one': 12}
+el 2021-2025 views  10,861 peak M06 sep/apr cur 0.283 [0.166, 0.403] uv 1.022 dose 1.02 years below 5/5 | twin 0.365 [0.326, 0.468] | cliff 29 Aug (22 Jul..20 Sep) drop 0.443 uv drop 0.066 uv/peak 0.79 | total sep/aug 1.017 | T apr 16.62 jun 26.12 sep 24.4 | holiday top M08 Jul 0.2092 Aug 0.3941
+it 2016-2025 views  40,333 peak M06 sep/apr cur 0.574 [0.484, 0.722] uv 0.985 dose 0.984 years below 10/10 | twin 0.69 [0.597, 0.786] | cliff 04 Sep (23 Aug..01 Oct) drop 0.36 uv drop 0.077 uv/peak 0.703 | total sep/aug 1.001 | T apr 14.88 jun 23.66 sep 22.27 | holiday top M08 Jul 0.18 Aug 0.3325
+he 2021-2025 views  18,977 peak M06 sep/apr cur 0.544 [0.423, 0.747] uv 1.013 dose 1.014 years below 5/5 | twin 0.667 [0.493, 0.794] | cliff 01 Jul (01 Jul..12 Sep) drop 0.28 uv drop -0.007 uv/peak 0.994 | total sep/aug 1.003 | T apr 19.55 jun 25.29 sep 26.88
+fr 2016-2025 views 260,369 peak M07 sep/apr cur 0.599 [0.547, 0.643] uv 0.958 dose 0.905 years below 10/10 | twin 0.673 [0.633, 0.743] | cliff 28 Aug (17 Aug..31 Aug) drop 0.318 uv drop 0.072 uv/peak 0.71 | total sep/aug 1.03 | T apr 11.38 jun 18.39 sep 16.72 | holiday top M08 Jul 0.1632 Aug 0.1878
+cs 2016-2025 views  25,714 peak M06 sep/apr cur 0.559 [0.467, 0.716] uv 0.955 dose 0.884 years below 10/10 | twin 0.637 [0.602, 0.772] | cliff 27 Aug (10 Jul..19 Sep) drop 0.33 uv drop 0.087 uv/peak 0.711 | total sep/aug 1.104 | T apr 10.21 jun 18.56 sep 15.46 | holiday top M07 Jul 0.2602 Aug 0.2177
+de 2016-2025 views 376,060 peak M06 sep/apr cur 0.739 [0.593, 0.861] uv 0.938 dose 0.872 years below 9/10 | twin 0.897 [0.78, 1.011] | cliff 31 Aug (01 Jul..26 Sep) drop 0.218 uv drop 0.087 uv/peak 0.648 | total sep/aug 0.998 | T apr 9.86 jun 18.36 sep 15.45 | holiday top M08 Jul 0.1117 Aug 0.1315
+nl 2016-2025 views  37,185 peak M06 sep/apr cur 0.659 [0.536, 0.778] uv 0.949 dose 0.851 years below 10/10 | twin 0.729 [0.603, 0.907] | cliff 14 Aug (01 Jul..21 Sep) drop 0.406 uv drop 0.049 uv/peak 0.776 | total sep/aug 0.998 | T apr 9.68 jun 16.4 sep 15.13 | holiday top M07 Jul 0.1849 Aug 0.1504
+da 2016-2025 views  16,522 peak M06 sep/apr cur 0.539 [0.389, 0.789] uv 0.919 dose 0.817 years below 9/10 | twin 0.472 [0.36, 0.621] | cliff 17 Aug (25 Jul..27 Sep) drop 0.408 uv drop 0.057 uv/peak 0.743 | total sep/aug 1.021 | T apr 7.4 jun 15.82 sep 14.25 | holiday top M07 Jul 0.2159 Aug 0.1144
+ru 2021-2025 views 112,521 peak M06 sep/apr cur 0.536 [0.36, 0.953] uv 0.905 dose 0.815 years below 4/5 | twin 0.775 [0.415, 0.893] | cliff 02 Sep (17 Jul..23 Sep) drop 0.229 uv drop 0.115 uv/peak 0.58 | total sep/aug 1.07 | T apr 6.45 jun 17.29 sep 12.09
+sv 2016-2025 views  19,926 peak M06 sep/apr cur 0.43 [0.319, 0.572] uv 0.887 dose 0.783 years below 10/10 | twin 0.503 [0.431, 0.65] | cliff 28 Jul (01 Jul..11 Sep) drop 0.415 uv drop 0.052 uv/peak 0.861 | total sep/aug 1.042 | T apr 5.62 jun 15.41 sep 12.94 | holiday top M07 Jul 0.2036 Aug 0.1111
+fi 2016-2025 views  47,091 peak M06 sep/apr cur 0.406 [0.335, 0.49] uv 0.895 dose 0.778 years below 10/10 | twin 0.388 [0.305, 0.499] | cliff 01 Aug (01 Jul..16 Aug) drop 0.445 uv drop 0.06 uv/peak 0.831 | total sep/aug 1.032 | T apr 4.44 jun 15.66 sep 12.41 | holiday top M07 Jul 0.1863 Aug 0.0874
+no 2016-2025 views  17,847 peak M07 sep/apr cur 0.274 [0.197, 0.424] uv 0.868 dose 0.744 years below 10/10 | twin 0.472 [0.361, 0.69] | cliff 04 Aug (27 Jul..30 Sep) drop 0.437 uv drop 0.053 uv/peak 0.803 | total sep/aug 1.066 | T apr 6.31 jun 16.09 sep 12.79 | holiday top M07 Jul 0.2416 Aug 0.1002
+ko 2016-2025 views  68,460 peak M05 sep/apr cur 0.647 [0.396, 0.995] uv 1.058 dose None years below 8/10 | twin 0.606 [0.4, 0.905] | cliff 01 Oct (16 Jul..01 Oct) drop 0.286 uv drop 0.083 uv/peak 0.548 | total sep/aug 1.031 | T apr None jun None sep None
+ja 2016-2025 views 171,547 peak M07 sep/apr cur 0.797 [0.683, 0.937] uv 1.056 dose None years below 9/10 | twin 0.767 [0.702, 0.872] | cliff 30 Aug (21 Aug..20 Sep) drop 0.227 uv drop 0.052 uv/peak 0.827 | total sep/aug 0.969 | T apr None jun None sep None
+holiday test rho 0.7455 p 0.008703
+  NO Aug share 0.293 | Aug/Jul cur 0.321 uv 0.777 excess 0.413 | Sep/Aug cur 0.513 uv 0.584
+  FI Aug share 0.319 | Aug/Jul cur 0.4 uv 0.783 excess 0.51 | Sep/Aug cur 0.583 uv 0.577
+  DK Aug share 0.346 | Aug/Jul cur 0.493 uv 0.82 excess 0.601 | Sep/Aug cur 0.799 uv 0.639
+  SE Aug share 0.353 | Aug/Jul cur 0.467 uv 0.791 excess 0.591 | Sep/Aug cur 0.574 uv 0.59
+  NL Aug share 0.449 | Aug/Jul cur 0.745 uv 0.837 excess 0.89 | Sep/Aug cur 0.593 uv 0.685
+  CZ Aug share 0.456 | Aug/Jul cur 0.653 uv 0.852 excess 0.767 | Sep/Aug cur 0.496 uv 0.686
+  FR Aug share 0.535 | Aug/Jul cur 0.8 uv 0.85 excess 0.942 | Sep/Aug cur 0.441 uv 0.709
+  DE Aug share 0.541 | Aug/Jul cur 0.75 uv 0.838 excess 0.895 | Sep/Aug cur 0.544 uv 0.666
+  IT Aug share 0.649 | Aug/Jul cur 0.719 uv 0.882 excess 0.816 | Sep/Aug cur 0.432 uv 0.734
+  EL Aug share 0.653 | Aug/Jul cur 0.699 uv 0.9 excess 0.777 | Sep/Aug cur 0.409 uv 0.766
