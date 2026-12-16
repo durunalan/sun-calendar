@@ -60,8 +60,8 @@ T = {
     "en": {
         "og_locale": "en_US", "og_locale_alt": "tr_TR",
         "title_tag": "The sun keeps its own calendar: the UV index and sunscreen",
-        "description": "In Istanbul the September sun is as strong as April’s, yet curiosity about sunscreen roughly halves. "
-                       "The sun’s calendar from 20 years of satellite data and Wikipedia in 12 languages.",
+        "description": "In Istanbul the September sun is as strong as April’s, yet interest in sunscreen falls to about half. "
+                       "A UV calendar from 20 years of satellite data.",
         "og_alt": "The sun keeps its own calendar: an essay with data on the UV index and sunscreen, by Duru Ünalan.",
         "keywords": "UV index, sunscreen, SPF, sun protection, September sun, skincare, holiday calendar, "
                     "Wikipedia pageviews, TEMIS, data analysis",
