@@ -103,6 +103,8 @@ Markalar için de iki takvim arasındaki boşluk bir fırsat. Merak bugün tatil
 - **Kampanyanın bitişini güneşe göre ayarlamak.** Norveççe, Fince ve İsveççe sayfalarda merak temmuzdan ağustosa yarıdan fazla düşüyor. Fransızca sayfada en sert düşüş ağustosun sonunda. Güneş ise ağustosta Oslo’da, Helsinki’de, Stockholm’de ve Paris’te ortalama olarak hâlâ zirvesinin yüzde 70’inden fazlası kadar güçlü.
 - **Boşluğu ölçmek.** Bu yazıdaki ikiz gün hesabı bir markanın arama, satış ya da sosyal medya verisiyle de yapılabilir. Aynı güneşe sonbaharda gösterilen ilginin bahardakine oranı, her yıl izlenebilecek basit bir ölçü oluşturuyor.
 
+Bu fikirleri, Türkiye’deki 12 şehir için bir zamanlama tablosu ve sonucu ölçecek bir testle [tek sayfalık bir kampanya önerisine](/sun/tr/brief/) dönüştürdüm.
+
 ## Verinin söyleyemedikleri
 
 - Vikipedi okumaları merakı ölçüyor. Kaç kişinin güneş kremi kullandığını ya da satın aldığını göstermiyor.

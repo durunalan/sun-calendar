@@ -103,6 +103,8 @@ For brands, the gap between the two calendars is an opportunity too. Curiosity t
 - **Time the end of a campaign by the sun.** On the Norwegian, Finnish and Swedish pages curiosity falls by more than half from July to August. On the French page the sharpest fall comes at the end of August. Yet in August the sun in Oslo, Helsinki, Stockholm and Paris is still, on average, more than 70 percent as strong as at its peak.
 - **Measure the gap.** The twin day calculation in this essay works with a brand’s own search, sales or social media data as well. The ratio of autumn interest to spring interest for the same sun is a simple measure to follow every year.
 
+I turned these ideas into a [one page campaign brief](/sun/brief/), with a timing table for the 12 cities in Turkey and a test to measure the result.
+
 ## What the data cannot tell
 
 - Wikipedia reads measure curiosity. They do not show how many people use or buy sunscreen.

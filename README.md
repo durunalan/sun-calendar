@@ -53,6 +53,7 @@ and keeps every file it already has.
 | 10 | Python (standard library) | `scripts/10_analysis.py` | every number in the essay: UV seasons, curiosity shapes, twin days with bootstrap intervals over years, a check against total Wikipedia traffic, the steepest weekly drop, the holiday test with an exact permutation test, temperature | `results/sun.json`, `results/cities.json`, `results/run.log` |
 | 20 | Python (standard library) | `scripts/20_build_pages.py` | the essay from `essay/*.md`, one page per language, with HTML charts, a table view for every chart and the city tool (`web/sun.js`); stops if a number from `results/sun.json` is missing from the text | `site/sun/` |
 | 30 | Python (Pillow) | `scripts/30_og_images.py` | link preview images (1200 x 630) in the site's fonts | `site/sun/og_*.png` |
+| 40 | Python (standard library) | `scripts/40_brief_pages.py` | a one page campaign brief from the findings, with a timing table for the 12 cities in Turkey and a geo test to measure it | `site/sun/brief/` |
 
 ## Run it
 
@@ -62,6 +63,7 @@ python3 scripts/10_analysis.py
 python3 scripts/20_build_pages.py
 python3 -m pip install pillow
 python3 scripts/30_og_images.py
+python3 scripts/40_brief_pages.py
 ```
 
 Python 3.9 or later. Only the last step needs a package.
